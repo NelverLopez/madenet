@@ -1,0 +1,13 @@
+{
+  "id": "inventario",
+  "nombre": "Madenet",
+  "tipo": "Sistema de escritorio",
+  "cerrado": true,
+  "icono": "inventario",
+  "color": "#1b3c5e",
+  "problema": "Un taller de ventanas de aluminio y vidrio cotizaba a mano: medía, buscaba cada perfil y accesorio en listas de precios y sumaba con calculadora, y el inventario se llevaba aparte.",
+  "solucion": "Programa de escritorio que arma la cotización de una ventana a partir de sus medidas, lleva el inventario y factura, con una parte web para administrar datos e imprimir documentos.",
+  "resultado": "La cotización de una ventana pasa de calcularse pieza por pieza a salir con un clic, con desglose de aluminio, accesorios y vidrio.",
+  "tecnologias": ["VB.NET", "WinForms", "PostgreSQL", "Python", "Django"],
+  "orden": 4
+}

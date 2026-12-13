@@ -1,0 +1,438 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BF473B7F-4A28-4589-9922-86B4F3A813BB}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Madenet_v00.My.MyApplication</StartupObject>
+    <RootNamespace>Madenet_v00</RootNamespace>
+    <AssemblyName>Madenet_v00</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Madenet_v00.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Madenet_v00.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>madenet.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.AsyncInterfaces.6.0.0\lib\net461\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.HashCode, Version=1.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.HashCode.1.1.1\lib\net461\Microsoft.Bcl.HashCode.dll</HintPath>
+    </Reference>
+    <Reference Include="Npgsql, Version=6.0.11.0, Culture=neutral, PublicKeyToken=5d8b90d52f46fda7, processorArchitecture=MSIL">
+      <HintPath>packages\Npgsql.6.0.11\lib\netstandard2.0\Npgsql.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Immutable, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Collections.Immutable.6.0.0\lib\net461\System.Collections.Immutable.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Diagnostics.DiagnosticSource.6.0.0\lib\net461\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Encodings.Web.6.0.0\lib\net461\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=6.0.0.10, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Json.6.0.10\lib\net461\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Channels, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Channels.6.0.0\lib\net461\System.Threading.Channels.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="dashboradprincipal.Designer.vb">
+      <DependentUpon>dashboradprincipal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="dashboradprincipal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\cadenasdeconexion\conexion.vb" />
+    <Compile Include="Moduls\cadenasdeconexion\Seguridad.vb" />
+    <Compile Include="Moduls\Tema.vb" />
+    <Compile Include="Moduls\configuracion\cotizador\frmsettingscotizador.Designer.vb">
+      <DependentUpon>frmsettingscotizador.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\configuracion\cotizador\frmsettingscotizador.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\configuracion\facturador\frmfacturadorsettings.Designer.vb">
+      <DependentUpon>frmfacturadorsettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\configuracion\facturador\frmfacturadorsettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\configuracion\frmsettingsgeneral.Designer.vb">
+      <DependentUpon>frmsettingsgeneral.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\configuracion\frmsettingsgeneral.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\configuracion\inventarios\frminventariosettings.Designer.vb">
+      <DependentUpon>frminventariosettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\configuracion\inventarios\frminventariosettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\configuracion\usuarios\frmadmin.Designer.vb">
+      <DependentUpon>frmadmin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\configuracion\usuarios\frmadmin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\cotizador\clientes\frmclientes2.Designer.vb">
+      <DependentUpon>frmclientes2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\cotizador\clientes\frmclientes2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\cotizador\frmcotizador.Designer.vb">
+      <DependentUpon>frmcotizador.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\cotizador\frmcotizador.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\cotizador\vidrios\frmbuscarvidrio.Designer.vb">
+      <DependentUpon>frmbuscarvidrio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\cotizador\vidrios\frmbuscarvidrio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\facturador\clientes\frmclientes.Designer.vb">
+      <DependentUpon>frmclientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\facturador\clientes\frmclientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\facturador\clientes\frmregistrarclientes.Designer.vb">
+      <DependentUpon>frmregistrarclientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\facturador\clientes\frmregistrarclientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\facturador\dashboardfacturador.Designer.vb">
+      <DependentUpon>dashboardfacturador.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\facturador\dashboardfacturador.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\facturador\facturador\dentro\frmagregar.Designer.vb">
+      <DependentUpon>frmagregar.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\facturador\facturador\dentro\frmagregar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\facturador\facturador\frmcotizar.Designer.vb">
+      <DependentUpon>frmcotizar.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\facturador\facturador\frmcotizar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\iniciosesion\LoginForm1.Designer.vb">
+      <DependentUpon>LoginForm1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\iniciosesion\LoginForm1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Accesorios\frmaccesorios.Designer.vb">
+      <DependentUpon>frmaccesorios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Accesorios\frmaccesorios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Accesorios\Reporte\frmbusquedaaccesorios.Designer.vb">
+      <DependentUpon>frmbusquedaaccesorios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Accesorios\Reporte\frmbusquedaaccesorios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Accesorios\Reporte\frmreporteaccesorios.Designer.vb">
+      <DependentUpon>frmreporteaccesorios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Accesorios\Reporte\frmreporteaccesorios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Aluminio\frmMateriales.Designer.vb">
+      <DependentUpon>frmMateriales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Aluminio\frmMateriales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Aluminio\reporte\frmbusquedaaluminio.Designer.vb">
+      <DependentUpon>frmbusquedaaluminio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Aluminio\reporte\frmbusquedaaluminio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Aluminio\reporte\frmreporteAluminio.Designer.vb">
+      <DependentUpon>frmreporteAluminio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Aluminio\reporte\frmreporteAluminio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\inventarios\dashboardinventario.Designer.vb">
+      <DependentUpon>dashboardinventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\inventarios\dashboardinventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Vidrio\frmtipodevidrios.Designer.vb">
+      <DependentUpon>frmtipodevidrios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Vidrio\frmtipodevidrios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Vidrio\reportes\frmbusquedavidrio.Designer.vb">
+      <DependentUpon>frmbusquedavidrio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Vidrio\reportes\frmbusquedavidrio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Vidrio\reportes\frmreportevidrio.Designer.vb">
+      <DependentUpon>frmreportevidrio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Moduls\inventarios\Vidrio\reportes\frmreportevidrio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="dashboradprincipal.resx">
+      <DependentUpon>dashboradprincipal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\configuracion\cotizador\frmsettingscotizador.resx">
+      <DependentUpon>frmsettingscotizador.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\configuracion\facturador\frmfacturadorsettings.resx">
+      <DependentUpon>frmfacturadorsettings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\configuracion\frmsettingsgeneral.resx">
+      <DependentUpon>frmsettingsgeneral.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\configuracion\inventarios\frminventariosettings.resx">
+      <DependentUpon>frminventariosettings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\configuracion\usuarios\frmadmin.resx">
+      <DependentUpon>frmadmin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\cotizador\clientes\frmclientes2.resx">
+      <DependentUpon>frmclientes2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\cotizador\frmcotizador.resx">
+      <DependentUpon>frmcotizador.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\cotizador\vidrios\frmbuscarvidrio.resx">
+      <DependentUpon>frmbuscarvidrio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\facturador\clientes\frmclientes.resx">
+      <DependentUpon>frmclientes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\facturador\clientes\frmregistrarclientes.resx">
+      <DependentUpon>frmregistrarclientes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\facturador\dashboardfacturador.resx">
+      <DependentUpon>dashboardfacturador.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\facturador\facturador\dentro\frmagregar.resx">
+      <DependentUpon>frmagregar.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\facturador\facturador\frmcotizar.resx">
+      <DependentUpon>frmcotizar.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\iniciosesion\LoginForm1.resx">
+      <DependentUpon>LoginForm1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\inventarios\Accesorios\frmaccesorios.resx">
+      <DependentUpon>frmaccesorios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\inventarios\Accesorios\Reporte\frmbusquedaaccesorios.resx">
+      <DependentUpon>frmbusquedaaccesorios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\inventarios\Accesorios\Reporte\frmreporteaccesorios.resx">
+      <DependentUpon>frmreporteaccesorios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\inventarios\Aluminio\frmMateriales.resx">
+      <DependentUpon>frmMateriales.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\inventarios\Aluminio\reporte\frmbusquedaaluminio.resx">
+      <DependentUpon>frmbusquedaaluminio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\inventarios\Aluminio\reporte\frmreporteAluminio.resx">
+      <DependentUpon>frmreporteAluminio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\inventarios\dashboardinventario.resx">
+      <DependentUpon>dashboardinventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\inventarios\Vidrio\frmtipodevidrios.resx">
+      <DependentUpon>frmtipodevidrios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\inventarios\Vidrio\reportes\frmbusquedavidrio.resx">
+      <DependentUpon>frmbusquedavidrio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Moduls\inventarios\Vidrio\reportes\frmreportevidrio.resx">
+      <DependentUpon>frmreportevidrio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\81518.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\inventario.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cotizador.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1147944.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\configuracion.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\portada.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1554561.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\022-growth.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\paletacolores.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Letras.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="madenet.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Horizontal-Line-PNG-Picture.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <Import Project="packages\System.Text.Json.6.0.10\buildTransitive\netstandard2.0\System.Text.Json.targets" Condition="Exists('packages\System.Text.Json.6.0.10\buildTransitive\netstandard2.0\System.Text.Json.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\System.Text.Json.6.0.10\buildTransitive\netstandard2.0\System.Text.Json.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\System.Text.Json.6.0.10\buildTransitive\netstandard2.0\System.Text.Json.targets'))" />
+  </Target>
+</Project>

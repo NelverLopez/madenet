@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
+
+# Python / Django
+__pycache__/
+*.pyc
+.venv/
+venv/
+staticfiles/
+*.sqlite3
+
+# Secretos y configuración local
+.env
+*.local.config

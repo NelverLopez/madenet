@@ -1,0 +1,106 @@
+-- Datos de prueba inventados para Madenet. Ningún precio, cliente ni usuario es real.
+-- Usuarios: demo / demo1234 (administrador) y ventas / ventas12 (cotizador y facturador).
+
+INSERT INTO "DataBase_configuracion" (nombre, modificacion) VALUES
+  ('Nombre de los Paquetes:', 'VENTANA EN 2 PAÑOS'),
+  ('Nombre de los Paquetes:', 'VENTANA EN 3 PAÑOS FIJO AL CENTRO'),
+  ('Nombre de los Paquetes:', 'VENTANA EN 4 PAÑOS CORREDIZA'),
+  ('Nombre de los Paquetes:', 'PUERTA P-80 2 PAÑOS'),
+  ('Agregar Categoría:', 'L50'),
+  ('Agregar Categoría:', 'L80'),
+  ('Color:', 'Natural'),
+  ('Color:', 'Bronce'),
+  ('Color:', 'Blanco'),
+  ('Utilidad:', '0'),
+  ('Utilidad:', '10'),
+  ('Utilidad:', '20'),
+  ('Utilidad:', '30');
+
+INSERT INTO "DataBase_materiales" (codigo, nombre, cant, precio, color, ligue, "desc", fecha) VALUES
+  ('741588-Na', 'Contramarco inferior (umbral)', 20, 3900.0, 'Natural', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 0),
+  ('741588-Br', 'Contramarco inferior (umbral)', 21, 4368.0, 'Bronce', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 1),
+  ('741588-Bl', 'Contramarco inferior (umbral)', 22, 4212.0, 'Blanco', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 2),
+  ('741589-Na', 'Marco inferior de hoja', 23, 3100.0, 'Natural', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 3),
+  ('741589-Br', 'Marco inferior de hoja', 24, 3472.0, 'Bronce', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 4),
+  ('741589-Bl', 'Marco inferior de hoja', 25, 3348.0, 'Blanco', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 5),
+  ('741590-Na', 'Marco vertical central', 26, 3300.0, 'Natural', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 6),
+  ('741590-Br', 'Marco vertical central', 27, 3696.0, 'Bronce', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 7),
+  ('741590-Bl', 'Marco vertical central', 28, 3564.0, 'Blanco', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 8),
+  ('741591-Na', 'Marco vertical lateral', 29, 3200.0, 'Natural', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 9),
+  ('741591-Br', 'Marco vertical lateral', 30, 3584.0, 'Bronce', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 10),
+  ('741591-Bl', 'Marco vertical lateral', 31, 3456.0, 'Blanco', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 11),
+  ('741592-Na', 'Contramarco lateral (jamba)', 32, 3600.0, 'Natural', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 12),
+  ('741592-Br', 'Contramarco lateral (jamba)', 33, 4032.0, 'Bronce', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 13),
+  ('741592-Bl', 'Contramarco lateral (jamba)', 34, 3888.0, 'Blanco', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 14),
+  ('741593-Na', 'Contramarco superior (cargador)', 20, 3800.0, 'Natural', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 15),
+  ('741593-Br', 'Contramarco superior (cargador)', 21, 4256.0, 'Bronce', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 16),
+  ('741593-Bl', 'Contramarco superior (cargador)', 22, 4104.0, 'Blanco', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 17),
+  ('741594-Na', 'Marco superior de hoja', 23, 3000.0, 'Natural', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 18),
+  ('741594-Br', 'Marco superior de hoja', 24, 3360.0, 'Bronce', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 19),
+  ('741594-Bl', 'Marco superior de hoja', 25, 3240.0, 'Blanco', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 20),
+  ('741597-Na', 'Acople para paño fijo', 26, 2500.0, 'Natural', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 21),
+  ('741597-Br', 'Acople para paño fijo', 27, 2800.0, 'Bronce', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 22),
+  ('741597-Bl', 'Acople para paño fijo', 28, 2700.0, 'Blanco', 'L50', 'Perfil línea L50, precio por metro', CURRENT_DATE - 23),
+  ('740022-Na', 'Moldura', 29, 1800.0, 'Natural', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 24),
+  ('740022-Br', 'Moldura', 30, 2016.0, 'Bronce', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 25),
+  ('740022-Bl', 'Moldura', 31, 1944.0, 'Blanco', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 26),
+  ('741580-Na', 'Acople de puerta', 32, 2900.0, 'Natural', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 27),
+  ('741580-Br', 'Acople de puerta', 33, 3248.0, 'Bronce', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 28),
+  ('741580-Bl', 'Acople de puerta', 34, 3132.0, 'Blanco', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 29),
+  ('741581-Na', 'Contramarco superior de puerta', 20, 5200.0, 'Natural', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 30),
+  ('741581-Br', 'Contramarco superior de puerta', 21, 5824.0, 'Bronce', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 31),
+  ('741581-Bl', 'Contramarco superior de puerta', 22, 5616.0, 'Blanco', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 32),
+  ('741582-Na', 'Contramarco inferior de puerta', 23, 5600.0, 'Natural', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 33),
+  ('741582-Br', 'Contramarco inferior de puerta', 24, 6272.0, 'Bronce', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 34),
+  ('741582-Bl', 'Contramarco inferior de puerta', 25, 6048.0, 'Blanco', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 35),
+  ('741583-Na', 'Marco superior de hoja de puerta', 26, 4300.0, 'Natural', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 36),
+  ('741583-Br', 'Marco superior de hoja de puerta', 27, 4816.0, 'Bronce', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 37),
+  ('741583-Bl', 'Marco superior de hoja de puerta', 28, 4644.0, 'Blanco', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 38),
+  ('741584-Na', 'Vertical central de puerta', 29, 4700.0, 'Natural', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 39),
+  ('741584-Br', 'Vertical central de puerta', 30, 5264.0, 'Bronce', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 0),
+  ('741584-Bl', 'Vertical central de puerta', 31, 5076.0, 'Blanco', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 1),
+  ('741585-Na', 'Vertical de cerradura', 32, 4600.0, 'Natural', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 2),
+  ('741585-Br', 'Vertical de cerradura', 33, 5152.0, 'Bronce', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 3),
+  ('741585-Bl', 'Vertical de cerradura', 34, 4968.0, 'Blanco', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 4),
+  ('741586-Na', 'Jamba de puerta', 20, 5000.0, 'Natural', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 5),
+  ('741586-Br', 'Jamba de puerta', 21, 5600.0, 'Bronce', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 6),
+  ('741586-Bl', 'Jamba de puerta', 22, 5400.0, 'Blanco', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 7),
+  ('741595-Na', 'Marco inferior de hoja de puerta', 23, 4400.0, 'Natural', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 8),
+  ('741595-Br', 'Marco inferior de hoja de puerta', 24, 4928.0, 'Bronce', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 9),
+  ('741595-Bl', 'Marco inferior de hoja de puerta', 25, 4752.0, 'Blanco', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 10),
+  ('741596-Na', 'Pisa alfombra', 26, 2100.0, 'Natural', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 11),
+  ('741596-Br', 'Pisa alfombra', 27, 2352.0, 'Bronce', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 12),
+  ('741596-Bl', 'Pisa alfombra', 28, 2268.0, 'Blanco', 'L80', 'Perfil línea L80, precio por metro', CURRENT_DATE - 13);
+
+INSERT INTO "DataBase_accesorios" (codigo, nombre, cant, ligue, color, "desc", precio, fecha) VALUES
+  ('811001-Si', 'Tornillo de ensamble', 50, 'L50', 'Sin color', 'Accesorio línea L50', 35, CURRENT_DATE - 0),
+  ('811002-Si', 'Spander (taco plástico)', 57, 'L50', 'Sin color', 'Accesorio línea L50', 40, CURRENT_DATE - 2),
+  ('811004-Si', 'Guía de hoja', 64, 'L50', 'Sin color', 'Accesorio línea L50', 450, CURRENT_DATE - 4),
+  ('811801-Si', 'Cierre media luna', 71, 'L50', 'Sin color', 'Accesorio línea L50', 2600, CURRENT_DATE - 6),
+  ('812203-Si', 'Empaque de presión (metro)', 78, 'L50', 'Sin color', 'Accesorio línea L50', 380, CURRENT_DATE - 8),
+  ('812402-Si', 'Felpa delgada (metro)', 85, 'L50', 'Sin color', 'Accesorio línea L50', 210, CURRENT_DATE - 10),
+  ('813105-Si', 'Rodín plástico', 92, 'L50', 'Sin color', 'Accesorio línea L50', 900, CURRENT_DATE - 12),
+  ('811001-Si', 'Tornillo de ensamble', 99, 'L80', 'Sin color', 'Accesorio línea L80', 35, CURRENT_DATE - 14),
+  ('811002-Si', 'Spander (taco plástico)', 106, 'L80', 'Sin color', 'Accesorio línea L80', 40, CURRENT_DATE - 16),
+  ('811004-Si', 'Guía de hoja', 113, 'L80', 'Sin color', 'Accesorio línea L80', 450, CURRENT_DATE - 18),
+  ('811603-Si', 'Cedazo (metro)', 120, 'L80', 'Sin color', 'Accesorio línea L80', 1500, CURRENT_DATE - 20),
+  ('811702-Ne', 'Cierre de puerta', 127, 'L80', 'Negro', 'Accesorio línea L80', 3400, CURRENT_DATE - 22),
+  ('811703-Si', 'Llavín con haladera', 134, 'L80', 'Sin color', 'Accesorio línea L80', 14500, CURRENT_DATE - 24),
+  ('812203-Si', 'Empaque de presión (metro)', 141, 'L80', 'Sin color', 'Accesorio línea L80', 380, CURRENT_DATE - 26),
+  ('812403-Si', 'Felpa de puerta (metro)', 148, 'L80', 'Sin color', 'Accesorio línea L80', 260, CURRENT_DATE - 28),
+  ('813106-Si', 'Rodín de puerta', 155, 'L80', 'Sin color', 'Accesorio línea L80', 2300, CURRENT_DATE - 30);
+
+INSERT INTO "DataBase_tipovidrio" (codigo, nombre, color, ligue, lamina, precio, "desc", fecha) VALUES
+  ('V-CL5', 'Vidrio claro 5 mm', 'Claro', 'L50', 12, 14500, 'Precio por metro cuadrado', CURRENT_DATE - 0),
+  ('V-BR5', 'Vidrio bronce 5 mm', 'Bronce', 'L50', 15, 16800, 'Precio por metro cuadrado', CURRENT_DATE - 5),
+  ('V-RF6', 'Vidrio reflectivo 6 mm', 'Reflectivo', 'L50', 18, 21900, 'Precio por metro cuadrado', CURRENT_DATE - 10),
+  ('V-LA6', 'Laminado de seguridad 6 mm', 'Claro', 'L50', 21, 32500, 'Precio por metro cuadrado', CURRENT_DATE - 15);
+
+INSERT INTO db_cotizar_clientes (nombre, email, tipocedula, cedula, telefono1, telefono2, direccioncliente) VALUES
+  ('Taller Ejemplo S.A.', 'contacto@ejemplo.com', 'Jurídica', '3101000001', '22000001', '88000001', 'San José, dirección de prueba'),
+  ('María Prueba Rodríguez', 'maria@ejemplo.com', 'Física', '100000001', '24000002', '87000002', 'Alajuela, dirección de prueba'),
+  ('Carlos Demo Vargas', 'carlos@ejemplo.com', 'Física', '200000002', '26000003', '86000003', 'Heredia, dirección de prueba');
+
+INSERT INTO "DataBase_usuarios" ("Nombre", "Apellido", "Usuario", "Contraseña", "idTipoUser") VALUES
+  ('Usuario', 'Demo', 'demo', 'pbkdf2_sha256$120000$5ELTLKvrVqmQNCF4HlcTCg==$ktkvD73P8N/Ow/vG7sjAmw7KHpNavSs2ycMQubXHq6Q=', 4),
+  ('Ventas', 'Demo', 'ventas', 'pbkdf2_sha256$120000$QnFYP3N9VQIMQGslUrzwhQ==$7XLF7+XzpCF8QAV2On/xNoafbAwwJpUAujAhakZj98w=', 2);

@@ -1,0 +1,41 @@
+{% load humanize %}<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ titulo }} — Madenet</title>
+<style>
+  :root { --tinta:#1b2a3a; --suave:#5b6b7b; --linea:#d5dde5; --marca:#1b3c5e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#eef2f5; color:var(--tinta); font:15px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:860px; margin:32px auto; background:#fff; padding:40px 48px; border-top:6px solid var(--marca); }
+  header { display:flex; justify-content:space-between; align-items:flex-start; gap:24px; margin-bottom:28px; }
+  h1 { font-size:26px; margin:0 0 4px; }
+  .negocio { text-align:right; color:var(--suave); font-size:13px; }
+  .negocio strong { color:var(--tinta); font-size:15px; display:block; }
+  .datos { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:4px 24px; margin-bottom:24px; font-size:14px; }
+  .datos span { color:var(--suave); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th { text-align:left; color:var(--suave); font-weight:600; border-bottom:2px solid var(--tinta); padding:8px 6px; }
+  td { border-bottom:1px solid var(--linea); padding:7px 6px; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .totales { margin:20px 0 0 auto; width:300px; font-size:14px; }
+  .totales div { display:flex; justify-content:space-between; padding:3px 0; }
+  .totales .final { font-size:18px; font-weight:700; border-top:2px solid var(--tinta); margin-top:6px; padding-top:8px; }
+  .imprimir { display:block; margin:0 0 20px auto; background:var(--marca); color:#fff; border:0; padding:8px 16px; border-radius:4px; cursor:pointer; font:inherit; }
+  .nota { margin-top:20px; padding:12px 16px; background:#f4f7f9; font-size:14px; }
+  @media print { body { background:#fff; } main { margin:0; padding:0; max-width:none; border:0; } .imprimir { display:none; } }
+  @media (max-width:640px) { main { padding:24px 18px; margin:0; } header { flex-direction:column; } .negocio { text-align:left; } }
+</style>
+</head>
+<body>
+<main>
+  <button class="imprimir" onclick="window.print()">Imprimir o guardar PDF</button>
+  <header>
+    <div><h1>{{ titulo }}</h1>{% block sub %}{% endblock %}</div>
+    <div class="negocio"><strong>{{ negocio.nombre }}</strong>{{ negocio.detalle }}</div>
+  </header>
+  {% block cuerpo %}{% endblock %}
+</main>
+</body>
+</html>

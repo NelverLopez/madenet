@@ -1,0 +1,21 @@
+{% extends "madenet/base.html" %}{% load humanize %}
+{% block sub %}<div>Fecha: {{ cab.fecha|date:"j \d\e F \d\e Y" }}</div>{% endblock %}
+{% block cuerpo %}
+<div class="datos">
+  <div><span>Cliente:</span> {{ cliente.0 }}</div>
+  <div><span>Cédula {{ cliente.1|lower }}:</span> {{ cliente.2|stringformat:"s" }}</div>
+  <div><span>Correo:</span> {{ cliente.3|default:"—" }}</div>
+  <div><span>Dirección:</span> {{ cliente.4|default:"—" }}</div>
+</div>
+<p>{{ extra }}</p>
+<table>
+  <thead><tr>{% for c in columnas %}<th{% if forloop.counter > 2 %} class="num"{% endif %}>{{ c }}</th>{% endfor %}</tr></thead>
+  <tbody>{% for f in filas %}<tr><td>{{ f.0 }}</td><td>{{ f.1 }}</td><td class="num">{{ f.2|floatformat:2 }}</td><td class="num">₡{{ f.3|floatformat:2|intcomma }}</td></tr>{% endfor %}</tbody>
+</table>
+<div class="totales">
+  <div><span>Subtotal</span><span>₡{{ cab.subtotal|floatformat:2|intcomma }}</span></div>
+  <div><span>Descuento ({{ cab.descuentodigi|floatformat }} %)</span><span>−₡{{ cab.descuento|floatformat:2|intcomma }}</span></div>
+  <div><span>IVA ({{ cab.ivadigi|floatformat }} %)</span><span>₡{{ cab.iva|floatformat:2|intcomma }}</span></div>
+  <div class="final"><span>Total</span><span>₡{{ cab.total|floatformat:2|intcomma }}</span></div>
+</div>
+{% endblock %}

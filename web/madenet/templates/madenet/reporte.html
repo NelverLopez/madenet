@@ -1,0 +1,11 @@
+{% extends "madenet/base.html" %}{% load humanize %}
+{% block sub %}<div>Generado: {% now "j \d\e F \d\e Y" %}{% if fecha %}, solicitado el {{ fecha|date:"j \d\e F" }}{% endif %}</div>{% endblock %}
+{% block cuerpo %}
+<table>
+  <thead><tr><th>Código</th><th>Nombre</th><th>Color</th><th class="num">Existencias</th><th class="num">Precio</th><th class="num">Actualizado</th></tr></thead>
+  <tbody>{% for f in filas %}<tr><td>{{ f.0 }}</td><td>{{ f.1 }}</td><td>{{ f.2 }}</td><td class="num">{{ f.3|floatformat }}</td><td class="num">₡{{ f.4|floatformat:2|intcomma }}</td><td class="num">{{ f.5|date:"d/m/Y" }}</td></tr>
+  {% empty %}<tr><td colspan="6">No hay registros.</td></tr>{% endfor %}</tbody>
+</table>
+<div class="totales"><div class="final"><span>Valor en bodega</span><span>₡{{ valor|floatformat:2|intcomma }}</span></div></div>
+{% if nota %}<div class="nota"><strong>Nota:</strong> {{ nota }}</div>{% endif %}
+{% endblock %}
